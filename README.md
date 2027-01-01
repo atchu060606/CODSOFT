@@ -24,7 +24,7 @@ Analysed 1,000 retail sales transactions to identify top-selling products, custo
 ## Visualisations
 
 ### Sales by Product Category
-![Sales by Category](sales_by_category.png)
+![Sales by Category](category_sales.png)
 
 ### Monthly Sales Trend
 ![Monthly Sales](monthly_sales.png)
@@ -40,8 +40,9 @@ Analysed 1,000 retail sales transactions to identify top-selling products, custo
 ## Project Files
 | File | Description |
 | --- | --- |
-| Task1_Retail_Sales.ipynb | Complete analysis notebook |
-| sales_by_category.png | Sales by category chart |
+| task1.py | Complete analysis code |
+| cleaned_retail_sales.csv | Cleaned dataset |
+| category_sales.png | Sales by category chart |
 | monthly_sales.png | Monthly sales chart |
 | age_distribution.png | Age distribution chart |
 
